@@ -27,3 +27,4 @@ echo "</div";
 ## php -S
 
 ![](https://github.com/Derekbouvia/SEC-480-01-Adv-Topics-in-Cyber-Security/blob/main/wiki_images/php-s.png)
+- Run your php server like so:

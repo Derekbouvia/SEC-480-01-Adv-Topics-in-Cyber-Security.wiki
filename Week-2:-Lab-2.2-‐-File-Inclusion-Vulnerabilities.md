@@ -25,3 +25,5 @@ echo "</div";
 - Create page1.html,page2.html,page3.html each with arbitrary content of your choice
 
 ## php -S
+
+![](https://github.com/Derekbouvia/SEC-480-01-Adv-Topics-in-Cyber-Security/blob/main/wiki_images/php-s.png)

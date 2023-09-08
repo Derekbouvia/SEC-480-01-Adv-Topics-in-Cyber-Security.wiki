@@ -21,6 +21,6 @@ else
 }
 echo "</div";
 ?>
-
+```
 - Create page1.html,page2.html,page3.html each with arbitrary content of your choice
 

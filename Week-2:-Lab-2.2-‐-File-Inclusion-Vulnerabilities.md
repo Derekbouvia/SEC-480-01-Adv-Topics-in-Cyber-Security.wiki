@@ -30,3 +30,6 @@ echo "</div";
 ![](https://github.com/Derekbouvia/SEC-480-01-Adv-Topics-in-Cyber-Security/blob/main/wiki_images/php-s.png)
 - Run your php server like so:
 ![](https://github.com/Derekbouvia/SEC-480-01-Adv-Topics-in-Cyber-Security/blob/main/wiki_images/php-s2.png)
+- Interact with the insecure php code by selecting buttons
+![](https://github.com/Derekbouvia/SEC-480-01-Adv-Topics-in-Cyber-Security/blob/main/wiki_images/php-s3.png)
+

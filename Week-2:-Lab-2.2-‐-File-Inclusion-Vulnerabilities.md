@@ -35,3 +35,21 @@ echo "</div";
 
 ## Deliverable 1.  See if you can display kali's /etc/passwd.  Provide a screenshot that shows the url used as well as output similar to the content below.
 ![](https://github.com/Derekbouvia/SEC-480-01-Adv-Topics-in-Cyber-Security/blob/main/wiki_images/etcpasswd.png)
+## Deliverable 2.  Figure out how to display the file that shows the current version of linux. OR display the php code associated with index.php.
+![](https://github.com/Derekbouvia/SEC-480-01-Adv-Topics-in-Cyber-Security/blob/main/wiki_images/php-s4.png)
+
+## RFI
+PHP has clamped down on enabling remote file includes.  Depending on the version and the settings in your php.ini file, this may be a possibility.  In this example, we've exposed rfi.html via a python webserver on 8000.  The following screenshot shows the attempt.
+
+- Create a file called rfi.html in your file-inclusion directory.
+- Make a copy of php.ini and put it in your file-inclusion directory
+
+![](https://github.com/Derekbouvia/SEC-480-01-Adv-Topics-in-Cyber-Security/blob/main/wiki_images/php-s5.png)
+
+- Modify the copied php.ini file so that the pictured flag is turn On
+
+![](https://github.com/Derekbouvia/SEC-480-01-Adv-Topics-in-Cyber-Security/blob/main/wiki_images/php-s6.png)
+
+- Restart the local php server with the following switches
+
+![](https://github.com/Derekbouvia/SEC-480-01-Adv-Topics-in-Cyber-Security/blob/main/wiki_images/php-s7.png)

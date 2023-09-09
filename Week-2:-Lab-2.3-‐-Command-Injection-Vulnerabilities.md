@@ -40,3 +40,10 @@ into the browser to access the page and typed "derek" into the Search bar. The r
 
 ## Deliverable 1.  Try the application out and search for a string of interest.
 ![](https://github.com/Derekbouvia/SEC-480-01-Adv-Topics-in-Cyber-Security/blob/main/wiki_images/grepper1.png)
+
+![](https://github.com/Derekbouvia/SEC-480-01-Adv-Topics-in-Cyber-Security/blob/main/wiki_images/cjv1.png)
+
+## Deliverable 2.  Figure out how to run commands of your choosing.  Provide a screenshot similar to the one below that shows your application output as well as commands you've snuck in.
+![](https://github.com/Derekbouvia/SEC-480-01-Adv-Topics-in-Cyber-Security/blob/main/wiki_images/cjv2.png)
+![](https://github.com/Derekbouvia/SEC-480-01-Adv-Topics-in-Cyber-Security/blob/main/wiki_images/cjv3.png)
+

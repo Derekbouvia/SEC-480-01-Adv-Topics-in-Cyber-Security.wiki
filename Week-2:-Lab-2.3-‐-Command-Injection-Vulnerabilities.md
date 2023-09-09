@@ -53,3 +53,6 @@ into the browser to access the page and typed "derek" into the Search bar. The r
 ![](https://github.com/Derekbouvia/SEC-480-01-Adv-Topics-in-Cyber-Security/blob/main/wiki_images/cjv2.png)
 ![](https://github.com/Derekbouvia/SEC-480-01-Adv-Topics-in-Cyber-Security/blob/main/wiki_images/cjv3.png)
 
+## Deliverable 3.  Write a technical article on command injection.  If you remember sec335, [shellshock](https://en.wikipedia.org/wiki/Shellshock_(software_bug)) was an example of this type of vulnerability.
+
+As seen in this lab command injection is a severe security vulberability. This occurs when applications mishandle user inputs, which can allow attackers to execute unauthorized commands. This vulnerability can lead to systems being compromised or even data breaches to name a few. Using input validation or statement parameters are some ways to prevent these types of vulnerabilities.

@@ -33,3 +33,5 @@ echo "</div";
 - Interact with the insecure php code by selecting buttons
 ![](https://github.com/Derekbouvia/SEC-480-01-Adv-Topics-in-Cyber-Security/blob/main/wiki_images/php-s3.png)
 
+## Deliverable 1.  See if you can display kali's /etc/passwd.  Provide a screenshot that shows the url used as well as output similar to the content below.
+![](https://github.com/Derekbouvia/SEC-480-01-Adv-Topics-in-Cyber-Security/blob/main/wiki_images/etcpasswd.png)

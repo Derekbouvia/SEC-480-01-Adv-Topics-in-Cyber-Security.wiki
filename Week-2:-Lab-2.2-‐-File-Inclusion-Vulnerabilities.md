@@ -5,6 +5,7 @@
 - Create the following index.php file
 
 ```
+
 <a href="index.php?page=page1.html"><button>page1</button></a><br/>
 <a href="index.php?page=page2.html"><button>page2</button></a><br/>
 <a href="index.php?page=page3.html"><button>page3</button></a><br/>

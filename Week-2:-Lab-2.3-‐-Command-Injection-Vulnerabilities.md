@@ -26,5 +26,17 @@ if(isset($_POST['search'])) {
 }
 ?>
 ```
+-NOTE 
+
+At first when I was trying to access the rockyou.txt file it was not locating it so I used [this resource](https://www.geeksforgeeks.org/how-to-extract-rockyou-txt-gz-file-in-kali-linux/#) to extract the file first so that I could then access it through the ad-hoc web server using the command 
+
+`php -S 127.0.0.1:9000`
+
+-next, I typed 
+
+`127.0.0.1:9000/grepper.php`
+
+into the browser to access the page and typed "derek" into the Search bar. The results are below.
+
 ## Deliverable 1.  Try the application out and search for a string of interest.
 ![](https://github.com/Derekbouvia/SEC-480-01-Adv-Topics-in-Cyber-Security/blob/main/wiki_images/grepper1.png)

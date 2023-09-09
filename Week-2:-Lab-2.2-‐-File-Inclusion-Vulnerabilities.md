@@ -53,3 +53,11 @@ PHP has clamped down on enabling remote file includes.  Depending on the version
 - Restart the local php server with the following switches
 
 ![](https://github.com/Derekbouvia/SEC-480-01-Adv-Topics-in-Cyber-Security/blob/main/wiki_images/php-s7.png)
+
+## Deliverable 3.  Figure out how to include rfi.html as shown below.  Provide a screenshot that shows this.
+
+![](https://github.com/Derekbouvia/SEC-480-01-Adv-Topics-in-Cyber-Security/blob/main/wiki_images/php-s8.png)
+
+## Deliverable 4.  Figure out how to include a rfi.php that executes a single command of your choice.  The example executes ifconfig.
+
+![](https://github.com/Derekbouvia/SEC-480-01-Adv-Topics-in-Cyber-Security/blob/main/wiki_images/php-s9.png)

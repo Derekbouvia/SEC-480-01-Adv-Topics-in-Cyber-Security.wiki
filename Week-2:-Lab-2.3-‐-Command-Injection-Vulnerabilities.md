@@ -43,7 +43,11 @@ into the browser to access the page and typed "derek" into the Search bar. The r
 
 ![](https://github.com/Derekbouvia/SEC-480-01-Adv-Topics-in-Cyber-Security/blob/main/wiki_images/cjv1.png)
 
-- I decided to use the semi colon after "derek" in the search bar followed by an ip a command to get the following results.
+- I decided to use the semi colon after "derek" in the search bar followed by an 
+
+`ip a`
+
+ command to get the following results.
 
 ## Deliverable 2.  Figure out how to run commands of your choosing.  Provide a screenshot similar to the one below that shows your application output as well as commands you've snuck in.
 ![](https://github.com/Derekbouvia/SEC-480-01-Adv-Topics-in-Cyber-Security/blob/main/wiki_images/cjv2.png)

@@ -27,3 +27,4 @@ if(isset($_POST['search'])) {
 ?>
 ```
 ## Deliverable 1.  Try the application out and search for a string of interest.
+![](https://github.com/Derekbouvia/SEC-480-01-Adv-Topics-in-Cyber-Security/blob/main/wiki_images/grepper1.png)

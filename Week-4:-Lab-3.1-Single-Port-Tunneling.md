@@ -10,3 +10,4 @@ You just don't happen to have access to msfconsole or some of the kali built in 
 * We will use an SSH forward tunnel to make this happen.
 ## SSH to rocky
 * Create a traditional SSH session with rocky using your cyber.local credentials.
+![](https://github.com/Derekbouvia/SEC-480-01-Adv-Topics-in-Cyber-Security/blob/main/wiki_images/5.png)

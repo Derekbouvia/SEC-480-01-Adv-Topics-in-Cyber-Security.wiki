@@ -39,5 +39,6 @@ You just don't happen to have access to msfconsole or some of the kali built in 
 # Deliverable 2.  Provide a screenshot similar to the one below that shows the invocation and catching of the reverse shell.
 ![](https://github.com/Derekbouvia/SEC-480-01-Adv-Topics-in-Cyber-Security/blob/main/wiki_images/12.png)
 * Step 2.  Create a limited user on kali without a password.  The only way to ssh will be via public key.
+
 ![](https://github.com/Derekbouvia/SEC-480-01-Adv-Topics-in-Cyber-Security/blob/main/wiki_images/13.png)
 * Step 3.  Create a keypair on the target without interactive prompts

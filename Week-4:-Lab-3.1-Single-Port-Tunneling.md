@@ -46,4 +46,4 @@ You just don't happen to have access to msfconsole or some of the kali built in 
 * Step 4.  Transfer the public key to the throwaway user's authorized_keys file.  You will need to apply permissions to the .ssh folder and the authorized_keys file.
 ![](https://github.com/Derekbouvia/SEC-480-01-Adv-Topics-in-Cyber-Security/blob/main/wiki_images/16.png)
 # Deliverable 3.  Provide a screenshot similar to the one below that shows the ssh reverse tunnel from rocky to kali being invoked (1) and the evidence of a successful curl through the tunnel (2).
-![](https://github.com/Derekbouvia/SEC-480-01-Adv-Topics-in-Cyber-Security/blob/main/wiki_images/Deliv3.png)
+![](https://github.com/Derekbouvia/SEC-480-01-Adv-Topics-in-Cyber-Security/blob/main/wiki_images/108.png)

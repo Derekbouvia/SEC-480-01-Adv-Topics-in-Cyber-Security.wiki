@@ -11,3 +11,19 @@ You just don't happen to have access to msfconsole or some of the kali built in 
 ## SSH to rocky
 * Create a traditional SSH session with rocky using your cyber.local credentials.
 ![](https://github.com/Derekbouvia/SEC-480-01-Adv-Topics-in-Cyber-Security/blob/main/wiki_images/5.png)
+* Create some html content (1) and run the python web server on an arbitrary high port(2).  If it is taken, take another in the 8000-9000 range.
+
+* Attempt to access the webpage (3) This should faile.  Despite the python web server listening on 0.0.0.0.  This is because of the rocky linux default firewall configuration.
+![](https://github.com/Derekbouvia/SEC-480-01-Adv-Topics-in-Cyber-Security/blob/main/wiki_images/6.png)
+![](https://github.com/Derekbouvia/SEC-480-01-Adv-Topics-in-Cyber-Security/blob/main/wiki_images/7.png)
+
+## Forward Tunnel
+![](https://github.com/Derekbouvia/SEC-480-01-Adv-Topics-in-Cyber-Security/blob/main/wiki_images/8.png)
+
+* On Kali, Invoke an additional SSH session, using the syntax below.  Replace the 8111 with the port your python web server is listening on.
+
+ - N means don't execute a remote command
+ - L binds kali local address 0.0.0.0 port 9111 to remote address 10.0.17.200 port 8111 (change this to yours)
+* The ssh server does not have to be the same system as the target but could be an intermediary between attacker and target.. 
+# Deliverable 1.  Observe the screenshot below, be sure to pick a different remote port for your python web server and bind to that port using your ssh command.  Provide a screenshot similar to the one below.
+![](https://github.com/Derekbouvia/SEC-480-01-Adv-Topics-in-Cyber-Security/blob/main/wiki_images/9.png)

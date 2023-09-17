@@ -27,3 +27,14 @@ You just don't happen to have access to msfconsole or some of the kali built in 
 * The ssh server does not have to be the same system as the target but could be an intermediary between attacker and target.. 
 # Deliverable 1.  Observe the screenshot below, be sure to pick a different remote port for your python web server and bind to that port using your ssh command.  Provide a screenshot similar to the one below.
 ![](https://github.com/Derekbouvia/SEC-480-01-Adv-Topics-in-Cyber-Security/blob/main/wiki_images/9.png)
+## Scenario 2, the Reverse Tunnel
+* Let's say you don't have direct ssh access to the target but rather you have an interactive console like a reverse shell that you acquired during the process of landing a foothold on the target.  Maybe the target doesn't have ssh services running at all.  We can still use the ssh client on the target to create a tunneling condition with the target.  In this case Kali would be the ssh server.  Great care needs to be taken so that your target doesn't actually reach over and exploit you.
+
+![](https://github.com/Derekbouvia/SEC-480-01-Adv-Topics-in-Cyber-Security/blob/main/wiki_images/11.png)
+* Step 1.  Let's replicate that limited shell scenario from a traditional ssh session with rocky.
+1. determine your IP on kali (10.0.17.0/24)
+2. create a netcat listener on kali
+3. invoke a bash reverse shell on rocky
+4. catch the shell on kali (this simulates our limited non/ssh shell)
+# Deliverable 2.  Provide a screenshot similar to the one below that shows the invocation and catching of the reverse shell.
+![](https://github.com/Derekbouvia/SEC-480-01-Adv-Topics-in-Cyber-Security/blob/main/wiki_images/12.png)
